@@ -1,0 +1,3 @@
+method,hits_by_query_50,median_first_query_through_50
+GP-UCB,20,9.5
+Random,19,12.0
